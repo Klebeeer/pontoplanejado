@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponto Planejado Marcenaria | Móveis Planejados em Botucatu</title>
+  <meta name="description" content="Móveis planejados em Botucatu com projeto 3D gratuito, fabricação sob medida, instalação especializada e acabamento premium. Solicite seu orçamento." />
+  <meta name="theme-color" content="#1C1208" />
+  <meta property="og:title" content="Ponto Planejado Marcenaria | Móveis Planejados em Botucatu" />
+  <meta property="og:description" content="Projeto 3D gratuito, móveis sob medida, acabamento premium e atendimento em Botucatu e região." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'GA_MEASUREMENT_ID');
+    gtag('config', 'AW-XXXXXXXXXX');
+
+    function trackEvent(eventName, params = {}) {
+      if (typeof gtag === 'function') {
+        gtag('event', eventName, params);
+      }
+    }
+
+    function gtagReportConversion(url) {
+      const callback = function () {
+        if (url) window.open(url, '_blank', 'noopener');
+      };
+
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          send_to: 'AW-XXXXXXXXXX/GOOGLE_ADS_CONVERSION_LABEL',
+          event_callback: callback
+        });
+      } else {
+        callback();
+      }
+      return false;
+    }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      min-width: 0;
+    }
+
+    :root {
+      --gold: #E8A020;
+      --gold-soft: #F6E4BE;
+      --brown: #3D2008;
+      --brown-soft: #6B3A1A;
+      --cream: #FAF6EF;
+      --off-white: #FDFAF5;
+      --charcoal: #1C1208;
+      --warm-gray: #75685A;
+      --line: rgba(61, 32, 8, 0.12);
+      --success: #25D366;
+      --container: 1180px;
+      --radius: 2px;
+      --shadow: 0 10px 30px rgba(28, 18, 8, 0.06);
+      --nav-height: 78px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 16px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Mulish', sans-serif;
+      background: var(--off-white);
+      color: var(--charcoal);
+      overflow-x: hidden;
+      line-height: 1.5;
+      text-rendering: optimizeLegibility;
+    }
+
+    img,
+    iframe,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a,
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(100% - 48px, var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 1rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      line-height: 1.3;
+    }
+
+    .section-tag::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.2vw, 3rem);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      overflow-wrap: anywhere;
+    }
+
+    .section-text {
+      font-size: 0.98rem;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--warm-gray);
+    }
+
+    .progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brown), var(--gold));
+      pointer-events: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(253, 250, 245, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    .site-nav {
+      min-height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .brand-mark {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark span {
+      position: absolute;
+      display: block;
+    }
+
+    .brand-mark .sq1 { top: 0; left: 0; width: 16px; height: 16px; background: var(--brown); }
+    .brand-mark .sq2 { top: 0; left: 20px; width: 18px; height: 28px; background: var(--brown); }
+    .brand-mark .sq3 { top: 20px; left: 0; width: 16px; height: 18px; background: var(--gold); }
+    .brand-mark .sq4 { top: 32px; left: 20px; width: 18px; height: 6px; background: var(--gold); }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-text strong,
+    .brand-text span {
+      display: block;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand-text strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+
+    .brand-text span {
+      margin-top: 0.18rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--brown);
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--off-white);
+      color: var(--brown);
+      flex-shrink: 0;
+    }
+
+    .nav-toggle svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .nav-links a {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--warm-gray);
+      transition: color 0.25s ease;
+      line-height: 1.2;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.98rem 1.6rem;
+      border-radius: var(--radius);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: 0.25s ease;
+      white-space: nowrap;
+      text-align: center;
+      min-height: 50px;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--off-white);
+    }
+
+    .btn-primary:hover {
+      background: var(--brown-soft);
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--brown);
+      color: var(--brown);
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      background: var(--brown);
+      color: var(--off-white);
+    }
+
+    .btn-whatsapp {
+      background: var(--success);
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover {
+      filter: brightness(0.95);
+    }
+
+    .hero {
+      padding: 64px 0 72px;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(circle at top right, rgba(232, 160, 32, 0.08), transparent 32%),
+        var(--off-white);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+      gap: 48px;
+      align-items: center;
+      min-height: calc(100vh - var(--nav-height) - 24px);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(232, 160, 32, 0.28);
+      background: #fff8ea;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brown-soft);
+      line-height: 1.3;
+      max-width: 100%;
+      flex-wrap: wrap;
+    }
+
+    .hero-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 5vw, 4.6rem);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      max-width: 11ch;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .hero-text {
+      max-width: 620px;
+      margin-top: 1.35rem;
+      font-size: 1rem;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--warm-gray);
+    }
+
+    .hero-proof {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.5rem;
+      margin-top: 1.5rem;
+      font-size: 0.88rem;
+      color: var(--warm-gray);
+    }
+
+    .hero-proof strong {
+      color: var(--brown);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 2rem;
+    }
+
+    .hero-note {
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      color: var(--warm-gray);
+      line-height: 1.7;
+    }
+
+    .hero-card {
+      padding: 2rem;
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(250,246,239,0.98));
+      box-shadow: var(--shadow);
+      width: 100%;
+    }
+
+    .hero-card-top {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .metric {
+      padding: 1rem;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.75);
+    }
+
+    .metric strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+
+    .metric span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.55;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brown);
+      overflow-wrap: anywhere;
+    }
+
+    .hero-card-copy {
+      margin-top: 1rem;
+      padding: 1.25rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(255,255,255,0.6);
+    }
+
+    .hero-card-copy h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 0.4rem;
+      line-height: 1.2;
+    }
+
+    .hero-card-copy p {
+      font-size: 0.92rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: var(--warm-gray);
+    }
+
+    .mini-stats {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .mini-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .mini-stat {
+      background: var(--off-white);
+      padding: 1.5rem 1.2rem;
+    }
+
+    .mini-stat strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+      line-height: 1;
+    }
+
+    .mini-stat span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brown);
+      margin-bottom: 0.3rem;
+      overflow-wrap: anywhere;
+    }
+
+    .mini-stat p {
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: var(--warm-gray);
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 40px;
+      align-items: start;
+    }
+
+    .about {
+      background: var(--cream);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .about-cards {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .about-card {
+      padding: 1.2rem 1.25rem;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      background: var(--off-white);
+    }
+
+    .about-card h3 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 0.35rem;
+      line-height: 1.5;
+    }
+
+    .about-card p {
+      font-size: 0.88rem;
+      line-height: 1.75;
+      color: var(--warm-gray);
+    }
+
+    .services {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      align-items: end;
+      margin-bottom: 2rem;
+    }
+
+    .section-head .section-text {
+      max-width: 360px;
+      text-align: right;
+    }
+
+    .services-grid,
+    .reviews-grid {
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-card {
+      background: var(--off-white);
+      padding: 1.8rem 1.4rem;
+      transition: background 0.25s ease;
+    }
+
+    .service-card:hover {
+      background: var(--cream);
+    }
+
+    .service-card .bar {
+      width: 34px;
+      height: 3px;
+      background: var(--gold);
+      margin-bottom: 1rem;
+      transition: width 0.25s ease;
+    }
+
+    .service-card:hover .bar {
+      width: 54px;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.18rem;
+      font-weight: 400;
+      margin-bottom: 0.6rem;
+      line-height: 1.25;
+    }
+
+    .service-card p {
+      font-size: 0.87rem;
+      line-height: 1.8;
+      color: var(--warm-gray);
+    }
+
+    .process {
+      background: var(--brown);
+      color: var(--off-white);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .process .section-tag,
+    .process .section-title {
+      color: var(--off-white);
+    }
+
+    .process .section-tag::before {
+      background: var(--gold);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+      margin-top: 2rem;
+    }
+
+    .step {
+      padding: 1.25rem 1rem 0;
+      text-align: center;
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 1rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--gold);
+      background: var(--brown);
+    }
+
+    .step h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.02rem;
+      font-weight: 400;
+      margin-bottom: 0.45rem;
+      line-height: 1.3;
+    }
+
+    .step p {
+      font-size: 0.83rem;
+      line-height: 1.75;
+      color: rgba(253, 250, 245, 0.72);
+    }
+
+    .reviews {
+      background: var(--cream);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .reviews-grid {
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 2rem;
+    }
+
+    .review-card {
+      background: var(--off-white);
+      padding: 1.5rem;
+    }
+
+    .review-stars {
+      font-size: 0.95rem;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      margin-bottom: 0.9rem;
+    }
+
+    .review-text {
+      font-size: 0.88rem;
+      line-height: 1.85;
+      color: var(--warm-gray);
+      font-style: italic;
+    }
+
+    .review-author {
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brown);
+      line-height: 1.5;
+    }
+
+    .map-section {
+      width: 100%;
+      background: var(--off-white);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 420px;
+      border: 0;
+    }
+
+    .contact {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 0.95rem;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: #fff8ea;
+      border: 1px solid rgba(232,160,32,0.28);
+      color: var(--brown);
+      font-size: 0.95rem;
+    }
+
+    .contact-label {
+      display: block;
+      margin-bottom: 0.15rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      line-height: 1.4;
+    }
+
+    .contact-value,
+    .contact-value a {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--charcoal);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-value a:hover {
+      color: var(--gold);
+    }
+
+    .hours {
+      margin-top: 1.5rem;
+      padding: 1.2rem;
+      border: 1px solid var(--line);
+      background: var(--cream);
+    }
+
+    .hours h3 {
+      margin-bottom: 0.9rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brown);
+      line-height: 1.4;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.42rem 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.84rem;
+      color: var(--warm-gray);
+      flex-wrap: wrap;
+    }
+
+    .hours-row:last-child {
+      border-bottom: 0;
+    }
+
+    .hours-row strong {
+      color: var(--charcoal);
+      font-weight: 600;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.5rem;
+    }
+
+    .form-shell {
+      padding: 1.5rem;
+      border: 1px solid var(--line);
+      background: var(--cream);
+      width: 100%;
+    }
+
+    .form-shell h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      margin-bottom: 0.4rem;
+      line-height: 1.2;
+    }
+
+    .form-shell p {
+      margin-bottom: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--warm-gray);
+      line-height: 1.7;
+    }
+
+    .lead-form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.38rem;
+    }
+
+    .field label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--warm-gray);
+      line-height: 1.4;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.85rem 0;
+      border: 0;
+      border-bottom: 1.5px solid rgba(61, 32, 8, 0.2);
+      background: transparent;
+      color: var(--charcoal);
+      font-size: 0.92rem;
+      font-weight: 400;
+      transition: border-color 0.25s ease;
+      border-radius: 0;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      line-height: 1.65;
+      color: var(--warm-gray);
+    }
+
+    .site-footer {
+      padding: 2rem 0;
+      background: var(--charcoal);
+      color: rgba(253,250,245,0.8);
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand strong,
+    .footer-brand span {
+      display: block;
+      line-height: 1;
+    }
+
+    .footer-brand strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+
+    .footer-brand span {
+      margin-top: 0.25rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(253,250,245,0.5);
+      line-height: 1.4;
+    }
+
+    .footer-copy,
+    .footer-credit {
+      font-size: 0.74rem;
+      color: rgba(253,250,245,0.5);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    .footer-credit:hover {
+      color: var(--gold);
+    }
+
+    .wa-float {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 999;
+      width: 56px;
+      height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--success);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.28);
+      font-size: 1.35rem;
+      transition: transform 0.2s ease;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.06);
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1200px) {
+      .hero-grid {
+        min-height: auto;
+        gap: 40px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .section {
+        padding: 76px 0;
+      }
+
+      .hero {
+        padding: 56px 0 64px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        max-width: 12ch;
+      }
+
+      .hero-card {
+        max-width: 100%;
+      }
+
+      .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .section-head .section-text {
+        text-align: left;
+        max-width: 100%;
+      }
+
+      .mini-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 820px) {
+      :root {
+        --nav-height: 74px;
+      }
+
+      .container {
+        width: min(100% - 32px, var(--container));
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .site-nav {
+        position: relative;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.95rem;
+        padding: 0.35rem 0 1rem;
+        border-top: 1px solid var(--line);
+        margin-top: 0.5rem;
+      }
+
+      .site-nav.open .nav-links {
+        display: flex;
+      }
+
+      .site-nav .nav-cta {
+        display: none;
+      }
+
+      .hero-card-top,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .hero {
+        padding: 48px 0 56px;
+      }
+
+      .map-frame {
+        height: 340px;
+      }
+
+      .footer-grid {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero-title {
+        font-size: clamp(2.2rem, 10vw, 3.4rem);
+        max-width: none;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .steps,
+      .mini-stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card,
+      .review-card,
+      .mini-stat {
+        padding: 1.35rem 1.1rem;
+      }
+
+      .contact-row {
+        gap: 0.8rem;
+      }
+
+      .contact-icon {
+        width: 36px;
+        height: 36px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      :root {
+        --nav-height: 72px;
+      }
+
+      .container {
+        width: min(100% - 24px, var(--container));
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+
+      .hero {
+        padding: 40px 0 48px;
+      }
+
+      .section-title {
+        font-size: clamp(1.8rem, 8vw, 2.3rem);
+      }
+
+      .hero-text,
+      .section-text,
+      .form-shell p,
+      .contact-value,
+      .contact-value a {
+        font-size: 0.92rem;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 0.95rem 1rem;
+      }
+
+      .hero-actions,
+      .contact-actions {
+        flex-direction: column;
+      }
+
+      .hero-proof {
+        flex-direction: column;
+        gap: 0.55rem;
+      }
+
+      .hero-card {
+        padding: 1.2rem;
+      }
+
+      .hero-card-copy {
+        padding: 1rem;
+      }
+
+      .form-shell {
+        padding: 1.2rem;
+      }
+
+      .map-frame {
+        height: 300px;
+      }
+
+      .wa-float {
+        width: 52px;
+        height: 52px;
+        right: 0.9rem;
+        bottom: 0.9rem;
+        font-size: 1.2rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+      }
+
+      .brand-mark .sq1 { width: 14px; height: 14px; }
+      .brand-mark .sq2 { left: 18px; width: 16px; height: 24px; }
+      .brand-mark .sq3 { top: 18px; width: 14px; height: 16px; }
+      .brand-mark .sq4 { top: 28px; left: 18px; width: 16px; height: 6px; }
+
+      .brand-text strong {
+        font-size: 0.96rem;
+      }
+
+      .brand-text span {
+        font-size: 0.64rem;
+        letter-spacing: 0.12em;
+      }
+
+      .hero-badge {
+        font-size: 0.66rem;
+        padding: 0.42rem 0.75rem;
+      }
+
+      .hero-title {
+        font-size: clamp(2rem, 11vw, 2.8rem);
+        line-height: 1.06;
+      }
+
+      .hero-text {
+        margin-top: 1rem;
+        line-height: 1.75;
+      }
+
+      .metric strong {
+        font-size: 1.7rem;
+      }
+
+      .metric span,
+      .mini-stat span,
+      .contact-label,
+      .field label,
+      .hours h3 {
+        letter-spacing: 0.08em;
+      }
+
+      .section-tag {
+        font-size: 0.66rem;
+        gap: 0.55rem;
+      }
+
+      .section-tag::before {
+        width: 20px;
+      }
+
+      .hours-row {
+        flex-direction: column;
+        gap: 0.15rem;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .container {
+        width: min(100% - 20px, var(--container));
+      }
+
+      .hero-title {
+        font-size: 1.9rem;
+      }
+
+      .btn {
+        font-size: 0.72rem;
+        letter-spacing: 0.06em;
+      }
+
+      .service-card h3,
+      .hero-card-copy h3,
+      .form-shell h3 {
+        font-size: 1.25rem;
+      }
+
+      .map-frame {
+        height: 260px;
+      }
+
+      .wa-float {
+        width: 48px;
+        height: 48px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .fade-up {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="progress" id="progressBar" aria-hidden="true"></div>
+
+  <a
+    class="wa-float"
+    id="waFloat"
+    href="https://wa.me/5514997868645?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento."
+    target="_blank"
+    rel="noopener"
+    aria-label="Abrir conversa no WhatsApp"
+    data-track="whatsapp_float"
+  >💬</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+        <a href="#top" class="brand" aria-label="Ponto Planejado Marcenaria">
+          <div class="brand-mark" aria-hidden="true">
+            <span class="sq1"></span>
+            <span class="sq2"></span>
+            <span class="sq3"></span>
+            <span class="sq4"></span>
+          </div>
+          <div class="brand-text">
+            <strong>PONTO</strong>
+            <span>PLANEJADO</span>
+          </div>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <a
+          href="https://wa.me/5514997868645?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-primary nav-cta"
+          data-track="whatsapp_header"
+        >Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="fade-up">
+            <div class="hero-badge">Botucatu, SP · Marcenaria desde 2018</div>
+            <h1 class="hero-title">Móveis planejados para contar a sua <em>história</em>.</h1>
+            <p class="hero-text">
+              Projeto 3D gratuito, fabricação sob medida, acabamento premium e instalação especializada para transformar cada ambiente com funcionalidade e elegância.
+            </p>
+
+            <div class="hero-proof">
+              <span><strong>5,0 no Google</strong> · 60 avaliações</span>
+              <span><strong>+500 projetos</strong> entregues</span>
+              <span><strong>12x sem juros</strong></span>
+            </div>
+
+            <div class="hero-actions">
+              <a
+                href="https://wa.me/5514997868645?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+                data-track="whatsapp_hero"
+              >Solicitar orçamento</a>
+
+              <a href="#servicos" class="btn btn-secondary" data-track="ver_servicos_hero">Ver serviços</a>
+            </div>
+
+            <p class="hero-note">Atendimento em Botucatu e região. Visita e apresentação inicial sem compromisso.</p>
+          </div>
+
+          <aside class="hero-card fade-up" aria-label="Destaques da empresa">
+            <div class="hero-card-top">
+              <div class="metric">
+                <strong>3D</strong>
+                <span>Projeto gratuito</span>
+              </div>
+              <div class="metric">
+                <strong>12x</strong>
+                <span>Sem juros</span>
+              </div>
+              <div class="metric">
+                <strong>5,0★</strong>
+                <span>Google</span>
+              </div>
+              <div class="metric">
+                <strong>+500</strong>
+                <span>Projetos</span>
+              </div>
+            </div>
+
+            <div class="hero-card-copy">
+              <h3>Qualidade, prazo e acabamento.</h3>
+              <p>
+                Cada projeto é pensado para o seu espaço, sua rotina e seu estilo, com execução profissional do início ao fim.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="mini-stats">
+      <div class="container">
+        <div class="mini-stats-grid fade-up">
+          <div class="mini-stat">
+            <strong>+500</strong>
+            <span>Projetos entregues</span>
+            <p>Ambientes transformados em Botucatu e região.</p>
+          </div>
+          <div class="mini-stat">
+            <strong>5,0★</strong>
+            <span>Nota no Google</span>
+            <p>Prova social forte para gerar mais confiança.</p>
+          </div>
+          <div class="mini-stat">
+            <strong>3D</strong>
+            <span>Projeto inicial</span>
+            <p>Visualização antes da produção.</p>
+          </div>
+          <div class="mini-stat">
+            <strong>12x</strong>
+            <span>Facilidade</span>
+            <p>Condições para facilitar sua decisão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="fade-up">
+            <div class="section-tag">Sobre nós</div>
+            <h2 class="section-title">Arte, precisão e <em style="color:var(--gold);font-style:italic;">qualidade</em> em cada detalhe.</h2>
+            <p class="section-text" style="margin-top:1.2rem;">
+              A Ponto Planejado Marcenaria desenvolve móveis planejados sob medida para cozinhas, dormitórios, closets, salas, banheiros e apartamentos completos.
+            </p>
+            <p class="section-text" style="margin-top:1rem;">
+              Unimos escuta, projeto, fabricação e montagem com foco em funcionalidade, acabamento e atendimento profissional em todas as etapas.
+            </p>
+          </div>
+
+          <div class="about-cards fade-up">
+            <article class="about-card">
+              <h3>Projeto personalizado em 3D</h3>
+              <p>Você aprova o conceito e os detalhes antes da produção.</p>
+            </article>
+            <article class="about-card">
+              <h3>Materiais de qualidade superior</h3>
+              <p>Acabamentos e padrões que valorizam o ambiente e aumentam a durabilidade.</p>
+            </article>
+            <article class="about-card">
+              <h3>Prazo, montagem e limpeza</h3>
+              <p>Execução organizada, instalação cuidadosa e entrega profissional.</p>
+            </article>
+            <article class="about-card">
+              <h3>Condições especiais para MRV</h3>
+              <p>Projetos e condições pensados para apartamentos compactos e integrados.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-head fade-up">
+          <div>
+            <div class="section-tag">O que fazemos</div>
+            <h2 class="section-title">Nossos serviços</h2>
+          </div>
+          <p class="section-text">Cada ambiente merece um projeto funcional, bonito e sob medida para o seu dia a dia.</p>
+        </div>
+
+        <div class="services-grid fade-up">
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Cozinhas Planejadas</h3>
+            <p>Armários, bancadas e composições pensadas para circulação, estética e aproveitamento real do espaço.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Dormitórios & Closets</h3>
+            <p>Guarda-roupas, cabeceiras e soluções de organização para conforto e praticidade no dia a dia.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Salas de Estar & Jantar</h3>
+            <p>Painéis, racks, buffets e móveis que valorizam o ambiente com equilíbrio visual.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Home Office</h3>
+            <p>Ambientes funcionais para produtividade, organização e conforto em casa.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Banheiros Planejados</h3>
+            <p>Gabinetes e nichos sob medida para otimizar espaços compactos com sofisticação.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="bar"></div>
+            <h3>Apartamento Completo</h3>
+            <p>Projeto integrado para todos os ambientes com unidade visual e melhor aproveitamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="processo">
+      <div class="container">
+        <div class="fade-up">
+          <div class="section-tag">Como funciona</div>
+          <h2 class="section-title">Do primeiro contato à entrega final.</h2>
+        </div>
+
+        <div class="steps fade-up">
+          <article class="step">
+            <div class="step-number">01</div>
+            <h3>Visita & escuta</h3>
+            <p>Entendemos o ambiente, a necessidade e o estilo desejado.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">02</div>
+            <h3>Projeto 3D</h3>
+            <p>Apresentamos a proposta visual antes da produção.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">03</div>
+            <h3>Produção</h3>
+            <p>Fabricamos com atenção ao acabamento e ao controle de qualidade.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">04</div>
+            <h3>Montagem</h3>
+            <p>Instalamos com cuidado, organização e entrega profissional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="avaliacoes">
+      <div class="container">
+        <div class="fade-up">
+          <div class="section-tag">Clientes felizes</div>
+          <h2 class="section-title">O que dizem sobre nós</h2>
+        </div>
+
+        <div class="reviews-grid fade-up">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“Minha cozinha ficou maravilhosa. Material de qualidade, ótimo acabamento e equipe muito profissional do início ao fim.”</p>
+            <p class="review-author">Cliente verificada · Google</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“Trabalho impecável, atendimento excelente, preço justo e resultado acima da expectativa. Recomendo com tranquilidade.”</p>
+            <p class="review-author">Cliente verificado · Google</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">“O cuidado com a instalação e a limpeza no final fez muita diferença. Dá para ver o profissionalismo em cada detalhe.”</p>
+            <p class="review-author">Cliente verificada · Google</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section" aria-label="Mapa da empresa">
+      <iframe
+        class="map-frame"
+        title="Mapa da Ponto Planejado Marcenaria em Botucatu"
+        src="https://maps.google.com/maps?q=R.+Curuzu,+1489,+Centro,+Botucatu,+SP,+18600-060&output=embed&z=16"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="fade-up">
+            <div class="section-tag">Fale conosco</div>
+            <h2 class="section-title">Vamos criar algo <em style="color:var(--gold);font-style:italic;">especial</em> juntos?</h2>
+            <p class="section-text" style="margin-top:1.2rem;">
+              Agende uma visita sem compromisso. Apresentamos o projeto 3D e orientamos você nas melhores escolhas para o seu ambiente.
+            </p>
+
+            <div class="contact-info">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">📍</div>
+                <div>
+                  <span class="contact-label">Endereço</span>
+                  <div class="contact-value">R. Curuzu, 1489 — Centro, Botucatu-SP<br>CEP 18600-060</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">📞</div>
+                <div>
+                  <span class="contact-label">Telefone & WhatsApp</span>
+                  <div class="contact-value">
+                    <a href="tel:+551438810878">(14) 3881-0878</a> ·
+                    <a href="https://wa.me/5514997868645" target="_blank" rel="noopener" data-track="telefone_whatsapp_info">(14) 99786-8645</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">✉</div>
+                <div>
+                  <span class="contact-label">E-mail</span>
+                  <div class="contact-value">
+                    <a href="mailto:pontoplanejado@gmail.com">pontoplanejado@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hours">
+              <h3>Horário de funcionamento</h3>
+              <div class="hours-row"><strong>Segunda a quinta</strong><span>08:00 – 18:00</span></div>
+              <div class="hours-row"><strong>Sexta-feira</strong><span>08:00 – 17:00</span></div>
+              <div class="hours-row"><strong>Sábado</strong><span>08:00 – 12:00</span></div>
+              <div class="hours-row"><strong>Domingo</strong><span>Fechado</span></div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=R.+Curuzu,+1489,+Botucatu,+SP,+18600-060"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-secondary"
+                data-track="maps_contact"
+              >Abrir no Google Maps</a>
+
+              <a
+                href="https://wa.me/5514997868645?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20visita."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-whatsapp"
+                data-track="whatsapp_contact_info"
+              >Falar no WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="fade-up">
+            <div class="form-shell">
+              <h3>Solicite seu orçamento</h3>
+              <p>Preencha os dados abaixo. Ao enviar, abriremos o WhatsApp com a mensagem pronta e seus dados preenchidos.</p>
+
+              <form class="lead-form" id="leadForm">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="nome">Nome completo</label>
+                    <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required />
+                  </div>
+
+                  <div class="field">
+                    <label for="whatsapp">WhatsApp</label>
+                    <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="(14) 99999-9999" required />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="ambiente">Ambiente de interesse</label>
+                  <select id="ambiente" name="ambiente" required>
+                    <option value="">Selecione...</option>
+                    <option value="Cozinha planejada">Cozinha planejada</option>
+                    <option value="Dormitório / closet">Dormitório / closet</option>
+                    <option value="Sala de estar / jantar">Sala de estar / jantar</option>
+                    <option value="Home office">Home office</option>
+                    <option value="Banheiro planejado">Banheiro planejado</option>
+                    <option value="Apartamento completo">Apartamento completo</option>
+                    <option value="Outro projeto">Outro projeto</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="mensagem">Mensagem</label>
+                  <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o seu projeto..."></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  id="submitLead"
+                  data-track="whatsapp_form"
+                >Solicitar orçamento via WhatsApp</button>
+
+                <p class="form-note">
+                  Estrutura pronta para rastreamento de clique, envio e conversão no Google Ads/Google Analytics.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>PONTO PLANEJADO</strong>
+          <span>Marcenaria · Botucatu, SP</span>
+        </div>
+        <p class="footer-copy">© 2026 · Todos os direitos reservados</p>
+        <a href="https://triadedigital.com.br" target="_blank" rel="noopener" class="footer-credit">Desenvolvido por Tríade Digital</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const progressBar = document.getElementById('progressBar');
+      const nav = document.getElementById('siteNav');
+      const navToggle = document.getElementById('navToggle');
+      const leadForm = document.getElementById('leadForm');
+      const whatsappNumber = '5514997868645';
+
+      function updateProgressBar() {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+        progressBar.style.width = pct + '%';
+      }
+
+      window.addEventListener('scroll', updateProgressBar, { passive: true });
+      window.addEventListener('resize', updateProgressBar);
+      window.addEventListener('load', updateProgressBar);
+      updateProgressBar();
+
+      if (navToggle) {
+        navToggle.addEventListener('click', function () {
+          const isOpen = nav.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+          link.addEventListener('click', () => {
+            nav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-track]').forEach(element => {
+        element.addEventListener('click', function () {
+          const trackName = element.getAttribute('data-track');
+          trackEvent('cta_click', {
+            cta_name: trackName,
+            page_section: trackName
+          });
+        });
+      });
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+      } else {
+        document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+      }
+
+      function buildWhatsAppMessage(data) {
+        const lines = [
+          'Olá! Vim pelo site e gostaria de solicitar um orçamento.',
+          '',
+          'Nome: ' + data.nome,
+          'WhatsApp: ' + data.whatsapp,
+          'Ambiente de interesse: ' + data.ambiente
+        ];
+
+        if (data.mensagem) {
+          lines.push('Mensagem: ' + data.mensagem);
+        }
+
+        return encodeURIComponent(lines.join('\n'));
+      }
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const nome = document.getElementById('nome').value.trim();
+          const whatsapp = document.getElementById('whatsapp').value.trim();
+          const ambiente = document.getElementById('ambiente').value;
+          const mensagem = document.getElementById('mensagem').value.trim();
+
+          if (!nome || !whatsapp || !ambiente) {
+            trackEvent('form_error', {
+              form_name: 'lead_whatsapp',
+              error_type: 'required_fields'
+            });
+            return;
+          }
+
+          const waUrl = 'https://wa.me/' + whatsappNumber + '?text=' + buildWhatsAppMessage({
+            nome,
+            whatsapp,
+            ambiente,
+            mensagem
+          });
+
+          trackEvent('generate_lead', {
+            form_name: 'lead_whatsapp',
+            lead_channel: 'whatsapp'
+          });
+
+          gtagReportConversion(waUrl);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
